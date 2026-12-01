@@ -28,3 +28,19 @@
 
 ### Suggested new attractions
 - None this run — a verified candidate, Pretoria National Botanical Garden, was already suggested in the 2026-09-29 section above (prices re-confirmed this run at the same R100 peak / R80 off-peak via https://www.sanbi.org/gardens/pretoria/visitor-information/information/) and is still awaiting review.
+
+## 2026-12-01
+
+### Changes to existing attractions
+- **Voortrekker Monument**: price shown R110 adults, the official site still shows R250 per adult for local/SADC visitors with full grounds and museum access (R130 for children/students/pensioners, R370 for international adults, R180 for international children), plus a separate outdoor-grounds-only rate of R55 per adult / R35 per child with no museum access. Unchanged since last confirmed on 2026-11-01, still not applied to the page (source: https://vtm.org.za/toegangsfooie/). Opening hours are still not listed on the official page.
+- **Freedom Park**: price shown R150 guided, the official site confirms R90 standard adult admission (unchanged from last month), with pensioners and people with disabilities at R60, kids/students/scholars at R60, and international visitors at R170; there is no separate fee for the guided tours, which run at 09:00, 12:00 and 15:00. Newly confirmed opening hours: 08:00-16:30 daily (source: https://www.freedompark.co.za/sale-page/).
+- **Union Buildings & Gardens**: price shown Free; confirmed still free to enter the grounds (source: https://www.gauteng.net/whats-on-g/womens-day-2026-gauteng-heritage-sites/). No official government page gives current hours, so hours remain unconfirmed.
+- **Rietvlei Nature Reserve**: could not confirm the current adult entry fee — third-party listings still disagree (roughly R75 to R92, mostly undated) and the City of Tshwane's own Rietvlei page returned a server error (503) this run. Leave as is.
+- **National Zoological Garden**: could not confirm the current standard adult entry fee — third-party listings conflict (roughly R85 to R145, several appearing dated) and the zoo's own site (nzg.ac.za) could not be reached from this sandbox this run (DNS failure). Leave as is. See notice below.
+- **Cullinan Diamond Mine Tour**: could not confirm the current surface-tour price — resellers quote widely differing amounts in USD and ZAR with bundled transport and varying durations, and the operator's own booking site could not be found or reached from this sandbox this run. Leave as is.
+
+### Closures and notices
+- National Zoological Garden: running an admission promotion of R27 on the 27th of every month, across all ticket categories (excluding other paid offerings), from its 127th anniversary on 27 October 2026 until 27 September 2027 (source: https://www.timeslive.co.za/news/south-africa/2026-10-06-pretoria-zoo-extends-r27-admission-deal-until-september-2027/).
+
+### Suggested new attractions
+- None this run — checked Melrose House Museum and the Austin Roberts Bird Sanctuary as candidates, but neither has a current, consistently stated entrance fee from two independent sources, so both are skipped rather than guessed. The two candidates suggested in earlier runs (Ditsong National Museum of Natural History, Pretoria National Botanical Garden) are still awaiting review and are not repeated here.
