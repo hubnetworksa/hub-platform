@@ -29,3 +29,19 @@
 
 ### Suggested new attractions
 - None this run; nothing could be verified against two readable sources.
+
+## 2026-12-01
+
+### Changes to existing attractions
+- **Table Mountain Cableway**: page shows R420 return; the operator's ticket page lists standard adult return R475 online / R530 at the ticket office, child (4-17) R230 online / R270 at the office, valid 1 July 2026 to 30 June 2027 (source: https://www.tablemountain.net/plan-your-visit/ticket-prices/). Same as the 1 Nov proposal, reconfirmed. Hours on 27 Nov: first up 07:30, last up 19:00, last down 20:00 (source: https://www.tablemountain.net/).
+- **Kirstenbosch Botanical Garden**: page shows R250 adults; SANBI's page lists R110 for South African adult residents (ID needed) and R40 child (6-17), under 6 free, tickets online only (source: https://www.sanbi.org/gardens/kirstenboch/visitor-information/information/). The international adult fee did not appear in this run's read (the 1 Nov proposal said R270), so a person should confirm it. Garden open daily 08:00-19:00 (Sep-Mar), 08:00-18:00 (Apr-Aug).
+- **Robben Island Museum**: R600 incl. ferry still matches the non-South African adult fare (South African adult R400, child R310 / R210); museum hours 08:00-17:00 daily, departures 09:00, 11:00, 13:00, 15:00 (source: https://www.robben-island.org.za/). No change; consider labelling it "international adult".
+- **Cape Point & Chapman's Peak**: could not confirm; the SANParks rates page returned 403. Search snippets only: a capetown.travel guide gives R515 international adult valid to 31 Oct 2026, and a secondary news article suggests about R592 from 1 Nov 2026 (not confirmed on an official page). A person should check the SANParks rates page before changing the R400 figure.
+- **V&A Waterfront**: could not confirm; the official site returned HTTP 429. Leave as is.
+- **Stellenbosch Winelands**: could not confirm; tasting prices vary by estate. Leave as is.
+
+### Closures and notices
+- The Cableway homepage showed "The Cableway is now Closed" on 27 Nov 2026 with poor visibility; this looks like a live weather status banner, not a planned closure, so no closure is proposed (source: https://www.tablemountain.net/).
+
+### Suggested new attractions
+- None this run; nothing could be verified against two readable sources (Boulders Beach was considered, but its current fee conflicted across sources).
