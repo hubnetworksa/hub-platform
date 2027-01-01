@@ -45,3 +45,19 @@
 
 ### Suggested new attractions
 - None this run; nothing could be verified against two readable sources (Boulders Beach was considered, but its current fee conflicted across sources).
+
+## 2027-01-01
+
+### Changes to existing attractions
+- **Table Mountain Cableway**: page shows R420 return; the operator's ticket page lists adult return R475 online / R530 at the ticket office, child (4-17) R230 / R270, valid 1 July 2026 to 30 June 2027 (source: https://www.tablemountain.net/plan-your-visit/ticket-prices/). Same as previous proposals, reconfirmed. Opening hours on the page conflict between versions, so hours could not be confirmed.
+- **Kirstenbosch Botanical Garden**: page shows R250 adults; SANBI lists R270 international adult and R110 South African resident adult (ID needed), R40 child 6-17, under 6 free, online tickets only (source: https://www.sanbi.org/gardens/kirstenboch/visitor-information/information/). Consider "R270 adults (R110 SA residents)". Garden open daily 08:00-19:00 (Sep-Mar).
+- **Cape Point & Chapman's Peak**: page shows R400 park fee; search results (SANParks rates page listing, plus https://atta.travel/resource/sanparks-raises-international-conservation-fees-by-up-to-15-from-november.html) indicate the Cape of Good Hope international adult fee rose from R515 to R592 from 1 Nov 2026 until 31 Oct 2027. The SANParks page itself returned 403 to a direct fetch, so a person should confirm at https://www.sanparks.org/parks/table_mountain/tourism/tariffs.php before changing the figure.
+- **Robben Island Museum**: R600 incl. ferry matches the non-South African adult fare (South African adult R400; child R310 / R210) on the official site (source: https://www.robben-island.org.za/). The site also lists a Walking Tour at R1,400 non-SA adult, and conflicting departure times; museum hours 08:00-17:00 daily. Keep R600; consider labelling "international adult".
+- **V&A Waterfront**: could not confirm; the official site returned HTTP 429. Leave as is.
+- **Stellenbosch Winelands**: could not confirm; tasting prices vary by estate. Leave as is.
+
+### Closures and notices
+- No closure notices found on the Robben Island site; the Cableway page shows conflicting open/closed banners (live status, not a planned closure), so no closure is proposed (source: https://www.tablemountain.net/plan-your-visit/ticket-prices/).
+
+### Suggested new attractions
+- None this run; nothing could be verified against two readable sources.
