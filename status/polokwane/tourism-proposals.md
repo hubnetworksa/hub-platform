@@ -42,3 +42,17 @@
 
 ### Suggested new attractions
 - None this run (could not verify any with 2 sources).
+
+## 2027-01-01
+
+### Changes to existing attractions
+- **Run limitation**: operator sites are still blocked by the sandbox egress proxy (SANParks returned 403) and no search result carried an operator's own Polokwane figure, so no price or hours change is confirmed. Leave all page values as they are.
+- **Mapungubwe National Park**: a search summary of the SANParks 2026/27 fee schedule (valid 1 Nov 2026 to 31 Oct 2027) read the park's row as R76 adult / R38 child for South African residents, R158 / R78 for SADC nationals and R358 / R179 for other nationalities. The column labels were inferred, not read directly, so no change is proposed; the page's single "R120 conservation fee" matches none of these and likely needs to become a per-visitor-type figure. A human should check https://www.sanparks.org/wp-content/uploads/2026/02/daily_conservation_fees_2026_27.pdf.
+- **Polokwane Game Reserve**: could not confirm. The only figure found is a third-party listing (https://www.tourtravelworld.com/south-africa/limpopo/polokwane-game-reserve.htm) giving R50 adult / R30 under-12 and 06:00-18:00 daily, undated, against R60 shown on the page. No change proposed; a human should check https://www.lwr.gov.za/RatesAndFees.
+- Other attractions (Bakone Malapa, Modjadji Cycad Reserve, Peter Mokaba Stadium, Tzaneen & the Magoebaskloof, Hugh Exton Photographic Museum, Meropa Casino, Polokwane Golf Club, The Ranch Golf Course): could not confirm; leave as is.
+
+### Closures and notices
+- None found.
+
+### Suggested new attractions
+- None this run (could not verify any with 2 sources).
